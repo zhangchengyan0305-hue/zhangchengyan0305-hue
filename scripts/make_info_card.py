@@ -19,7 +19,7 @@ def build_info_card(output_path='info-card.svg'):
     <text y="70" class="row" style="animation-delay: 0.4s;"><tspan class="label">Role: </tspan><tspan class="val">Customer Quality Engineer (CQE) / Automation Developer</tspan></text>
     <text y="95" class="row" style="animation-delay: 0.5s;"><tspan class="label">Languages: </tspan><tspan class="val">Python, SQL, Excel VBA, HTML/CSS</tspan></text>
     <text y="120" class="row" style="animation-delay: 0.6s;"><tspan class="label">Hobbies: </tspan><tspan class="val">Automation, Low-Code (n8n), Computer Vision</tspan></text>
-    <text y="145" class="row" style="animation-delay: 0.7s;"><tspan class="label">Status: </tspan><tspan class="val">Building cool stuff 🚀</tspan></text>
+    <text y="145" class="row" style="animation-delay: 0.7s;"><tspan class="label">Status: </tspan><tspan class="val">Started a new full-time job 💼</tspan></text>
   </g>
 </svg>"""
     with open(output_path, 'w', encoding='utf-8') as f:

@@ -21,6 +21,8 @@
 
 > **Customer Quality Engineer (CQE) / Industrial Engineer (IE)**  
 > *“Bridging business strategy with technical execution to drive operational excellence.”*
+>
+> 🟢 **Status:** Currently working full-time.
 
 ---
 
